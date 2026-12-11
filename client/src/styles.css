@@ -16,19 +16,26 @@ label {
   font-optical-sizing: auto;
 }
 .header {
-	border: 2px solid red;
+	width: 90%;
+	margin: 0 auto;
 	display: flex;
+	align-items: center;
+	justify-content: space-between;
 }
 .hero {
 	display: flex;
 }
 .hero h1 {
+	margin: 0;
 	font-weight: 400;
-	font-size: 6rem;
+	font-size: 5.2rem;
 }
 .navbar {
-	border: 2px solid blue;
-	height: 3rem;
+	height: auto;
+	margin-top: 2rem;
+	display: flex;
+	gap: 1rem;
+	padding: 1.8rem 0;
 }
 .navbar a {
 	color: red;
@@ -38,8 +45,8 @@ label {
 	align-items: center;
 	justify-content: center;
 	gap: 1rem;
-	border: 2px solid green;
 }
-.guitarBody {
-	border: 2px solid blue;
+.home .guitarBody {
+	width: 25%;
+	height: auto;
 }
