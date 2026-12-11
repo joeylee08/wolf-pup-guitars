@@ -21,21 +21,21 @@ label {
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
+	padding: 2.2rem 0;
 }
 .hero {
 	display: flex;
 }
 .hero h1 {
 	margin: 0;
-	font-weight: 400;
+	font-weight: 450;
 	font-size: 5.2rem;
 }
 .navbar {
 	height: auto;
-	margin-top: 2rem;
 	display: flex;
-	gap: 1rem;
-	padding: 1.8rem 0;
+	gap: 2rem;
+	padding-top: 1rem;
 }
 .navbar a {
 	color: red;

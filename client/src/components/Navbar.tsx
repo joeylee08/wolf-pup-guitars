@@ -8,10 +8,10 @@ export default function Navbar() {
 				<h1>Wolf Pup Guitars</h1>
 			</div>
 			<nav className='navbar'>
-				<NavLink to="/"><House size={63}/></NavLink>
-				<NavLink to="/about"><BookOpen size={63}/></NavLink>
-				<NavLink to="/shop"><ShoppingCart size={63}/></NavLink>
-				<NavLink to="/contact"><Phone size={63}/></NavLink>
+				<NavLink to="/"><House size={52}/></NavLink>
+				<NavLink to="/about"><BookOpen size={52}/></NavLink>
+				<NavLink to="/shop"><ShoppingCart size={52}/></NavLink>
+				<NavLink to="/contact"><Phone size={52}/></NavLink>
 			</nav>
 		</div>
     
