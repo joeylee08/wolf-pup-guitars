@@ -5,7 +5,7 @@ export default function Navbar() {
   return (
 		<div className='header'>
 			<div className='hero'>
-				<h1>Wolf Pup Guitars</h1>
+				<h1>Wolf Pup <span>Guitars</span></h1>
 			</div>
 			<nav className='navbar'>
 				<NavLink to="/"><House size={52}/></NavLink>

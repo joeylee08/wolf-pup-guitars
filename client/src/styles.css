@@ -16,12 +16,13 @@ label {
   font-optical-sizing: auto;
 }
 .header {
-	width: 90%;
+	width: 100%;
 	margin: 0 auto;
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
-	padding: 2.2rem 0;
+	padding: 2.2rem 3rem;
+	background-color: #343432;
 }
 .hero {
 	display: flex;
@@ -30,6 +31,10 @@ label {
 	margin: 0;
 	font-weight: 450;
 	font-size: 5.2rem;
+	color: white;
+}
+.hero h1 span {
+	color: #DC0700;
 }
 .navbar {
 	height: auto;
@@ -38,7 +43,7 @@ label {
 	padding-top: 1rem;
 }
 .navbar a {
-	color: red;
+	color: white;
 }
 .home .child1 {
 	display: flex;
@@ -49,4 +54,9 @@ label {
 .home .guitarBody {
 	width: 25%;
 	height: auto;
+}
+.home .child2 {
+	background-color: #343432;
+	height: 12rem;
+
 }
