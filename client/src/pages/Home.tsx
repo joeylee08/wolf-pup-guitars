@@ -1,7 +1,11 @@
 const Home = () => {
 	return (
 		<div className='mainPage home'>
-			<h1>Home</h1>
+			<div className='child child1'>
+				<img src='/ivory.png' className='guitarBody'></img>
+				<img src='/black.png' className='guitarBody'></img>
+				<img src='orange.png' className='guitarBody'></img>
+			</div>
 		</div>
 	);
 }

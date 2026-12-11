@@ -1,12 +1,19 @@
 import { NavLink } from "react-router-dom";
+import { House, BookOpen, ShoppingCart, Phone, Book } from "lucide-react";
 
 export default function Navbar() {
   return (
-    <nav>
-      <NavLink to="/">Home</NavLink>
-      <NavLink to="/shop">Shop</NavLink>
-      <NavLink to="/about">About</NavLink>
-      <NavLink to="/contact">Contact</NavLink>
-    </nav>
+		<div className='header'>
+			<div className='hero'>
+				<h1>Wolf Pup Guitars</h1>
+			</div>
+			<nav className='navbar'>
+				<NavLink to="/"><House size={52}/></NavLink>
+				<NavLink to="/about"><BookOpen size={52}/></NavLink>
+				<NavLink to="/shop"><ShoppingCart size={52}/></NavLink>
+				<NavLink to="/contact"><Phone size={52}/></NavLink>
+			</nav>
+		</div>
+    
   );
 }

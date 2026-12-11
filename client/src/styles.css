@@ -1,7 +1,45 @@
 * { 
 	box-sizing: border-box; 
 }
-
+body {
+	margin: 0;
+}
 .mainPage {
-	width: auto;
+	width: 100%;
+}
+h1, h2, h3, h4, h5, p,
+input,
+select,
+textarea,
+label {
+	font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+}
+.header {
+	border: 2px solid red;
+	display: flex;
+}
+.hero {
+	display: flex;
+}
+.hero h1 {
+	font-weight: 400;
+	font-size: 6rem;
+}
+.navbar {
+	border: 2px solid blue;
+	height: 3rem;
+}
+.navbar a {
+	color: red;
+}
+.home .child1 {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 1rem;
+	border: 2px solid green;
+}
+.guitarBody {
+	border: 2px solid blue;
 }
