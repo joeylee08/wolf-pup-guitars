@@ -6,7 +6,9 @@ const Home = () => {
 				<img src='/black.png' className='guitarBody'></img>
 				<img src='orange.png' className='guitarBody'></img>
 			</div>
-			<div className='child child2'></div>
+			<div className='child child2'>
+				<img src='/wolfpuplogo.png' alt='wolfpuplogo' className='homeLogo'></img>
+			</div>
 		</div>
 	);
 }

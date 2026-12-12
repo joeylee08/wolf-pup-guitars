@@ -21,42 +21,52 @@ label {
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
-	padding: 2.2rem 3rem;
-	background-color: #343432;
+	padding: 2.6rem 3rem;
+	background-color: #EEE5D5;
 }
 .hero {
 	display: flex;
 }
 .hero h1 {
 	margin: 0;
-	font-weight: 450;
-	font-size: 5.2rem;
-	color: white;
+	font-weight: 460;
+	font-size: 5.6rem;
+	color: #493326;
 }
 .hero h1 span {
-	color: #DC0700;
+	color: red;
 }
 .navbar {
 	height: auto;
 	display: flex;
 	gap: 2rem;
-	padding-top: 1rem;
+	padding-top: 1.6rem;
 }
 .navbar a {
-	color: white;
+	color: #493326;
 }
 .home .child1 {
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	gap: 1rem;
+	gap: 2rem;
+	margin-bottom: 3rem;
 }
 .home .guitarBody {
 	width: 25%;
 	height: auto;
 }
 .home .child2 {
-	background-color: #343432;
-	height: 12rem;
-
+	background-color: #EEE5D5;
+	height: auto;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+	margin: 0;
+}
+.home .homeLogo {
+	width: 30%;
+	margin: 0;
+	padding: 0;
 }
